@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091321">
+<meta name="description" content="Jorge Rodriguez — cybersecurity portfolio, academic and independent engineering projects, quantum-resilient communications and space systems security.">
+<title>Jorge Rodriguez | Cybersecurity & Research</title>
+<style>
+:root{color-scheme:dark;--bg:#091321;--panel:#101e2e;--panel2:#0c1928;--line:#263e52;--cyan:#80cfff;--text:#f2f7fb;--muted:#a7b8ca;--dim:#8197ac;--green:#82cdb1;--max:1180px;--radius:14px;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--text);line-height:1.63}body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 82% 12%,#17374d 0,transparent 36%),linear-gradient(180deg,#091321,#0b1624)}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}button:disabled{cursor:default}::selection{background:#80cfff;color:#091321}.container{width:min(var(--max),calc(100% - 64px));margin:auto}.skip{position:absolute;top:-50px;left:12px;background:var(--cyan);color:var(--bg);padding:10px;z-index:10}.skip:focus{top:12px}.header{position:sticky;top:0;z-index:5;backdrop-filter:blur(18px);background:#091321ed;border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;gap:28px;justify-content:space-between}.brand{font-size:15px;letter-spacing:.16em;font-weight:750;white-space:nowrap;color:var(--cyan)}.brand strong{color:var(--text)}.brand:hover{text-decoration:none}.nav-links{display:flex;align-items:center;gap:25px}.nav-links a{color:var(--muted);font-size:13px;font-weight:550;white-space:nowrap}.nav-links a:hover{color:var(--cyan);text-decoration:none}.nav-links .nav-github{color:var(--cyan);border:1px solid #37566f;border-radius:7px;padding:7px 13px}.mobile-toggle{display:none;color:var(--cyan);border:1px solid var(--line);border-radius:7px;background:transparent;padding:6px 12px}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#80cfff06 1px,transparent 1px),linear-gradient(90deg,#80cfff06 1px,transparent 1px);background-size:57px 57px;mask-image:linear-gradient(90deg,transparent 10%,#000 100%);z-index:-1}.hero-inner{display:grid;grid-template-columns:1.18fr .82fr;align-items:center;gap:40px;padding:92px 0 78px;min-height:560px}.eyebrow,.kicker{font-size:11px;font-family:"Segoe UI",Arial,sans-serif;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan)}.hero h1{font-size:clamp(49px,6.3vw,86px);line-height:.99;letter-spacing:-.064em;margin:20px 0 15px;font-weight:700}.hero h1 span{display:block;color:var(--cyan)}.hero .lead{color:#d7e3ed;font-size:21px;letter-spacing:-.02em;line-height:1.43;max-width:570px;margin:0 0 18px}.hero .copy{color:var(--muted);max-width:580px;font-size:15px;margin:0 0 29px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 17px;border-radius:7px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:13px;font-weight:650;min-height:46px;transition:background .15s,border-color .15s,transform .15s}.btn:hover{text-decoration:none;border-color:var(--cyan);transform:translateY(-2px);background:#80cfff0d}.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#081522}.btn.primary:hover{background:#b3e3ff}.btn svg{width:15px;height:15px}.hero-visual{width:100%;max-width:490px;margin:auto;position:relative;isolation:isolate}.hero-visual:before{content:"";position:absolute;inset:22%;border-radius:50%;background:#50baff12;filter:blur(35px);z-index:-1}.orbital{display:block;width:100%;height:auto;overflow:visible}.orbit-spin{transform-origin:220px 220px;animation:spin 72s linear infinite}.orbit-reverse{transform-origin:220px 220px;animation:spin 96s linear infinite reverse}.orbit-dash{animation:dash 30s linear infinite}.pulse{animation:pulse 4s ease-in-out infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes dash{to{stroke-dashoffset:100}}@keyframes pulse{50%{opacity:.55}}.visual-caption{text-align:center;color:var(--dim);font-size:10px;letter-spacing:.16em;font-weight:600;margin:0}
+.focus-strip{border-bottom:1px solid var(--line);background:#0b1927bb}.focus-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:0}.focus-item{padding:22px 26px;border-right:1px solid var(--line)}.focus-item:first-child{padding-left:0}.focus-item:last-child{border-right:0}.focus-item b{display:block;font-size:13px;letter-spacing:.02em}.focus-item span{display:block;color:var(--dim);font-size:12px}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:31px}.section h2{font-size:clamp(29px,4vw,43px);font-weight:650;letter-spacing:-.045em;line-height:1.05;margin:9px 0 0}.section-head p{font-size:14px;color:var(--muted);max-width:450px;margin:0}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}.filter{background:transparent;color:var(--muted);border:1px solid var(--line);padding:6px 12px;border-radius:6px;font-size:12px;min-height:36px;font-weight:550}.filter:hover,.filter[aria-pressed=true]{color:var(--cyan);background:#80cfff0d;border-color:#517e9d}.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.project{display:flex;flex-direction:column;min-height:310px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(155deg,#132438,#0e1b2a 74%);padding:23px;position:relative;overflow:hidden;transition:transform .2s,border-color .2s}.project:hover{border-color:#52748e;transform:translateY(-4px)}.project[hidden]{display:none}.project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:9px;margin-bottom:23px}.project-symbol{width:46px;height:46px;color:var(--cyan);border:1px solid #34556c;border-radius:8px;background:#152c3e;display:flex;justify-content:center;align-items:center}.project-symbol svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}.status{font-size:10px;color:#b1cedf;white-space:nowrap;text-transform:uppercase;letter-spacing:.055em;border-radius:4px;background:#29465788;padding:4px 7px;line-height:1.3}.status.planned{color:#a5dcff;background:#224f6a75}.status.practice{color:#9bddc3;background:#20574655}.project h3{font-size:20px;line-height:1.27;letter-spacing:-.026em;margin:0 0 10px}.project p{color:var(--muted);font-size:13px;line-height:1.62;margin:0 0 15px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}.tags span{font-size:10px;padding:2px 7px;border:1px solid #30485d;border-radius:4px;color:#a7b8ca}.project-link{margin-top:auto;display:flex;align-items:center;gap:8px;border:0;background:transparent;padding:0;color:var(--cyan);font-weight:650;font-size:12px;align-self:flex-start}.project-link:hover{text-decoration:underline}
+.research-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.research-card,.panel{border:1px solid var(--line);background:linear-gradient(150deg,#132438,#0e1c2b);border-radius:var(--radius);padding:29px}.research-card h3,.panel h3{margin:10px 0 12px;font-size:24px;letter-spacing:-.035em;line-height:1.25}.research-card p,.panel p{font-size:14px;color:var(--muted)}.research-card .btn{margin-top:13px}.network-diagram{border:1px solid var(--line);border-radius:var(--radius);background:#0d1c2b;display:grid;place-items:center;min-height:270px;padding:20px}.network-diagram svg{width:100%;max-width:480px;height:auto}.roadmap{margin:25px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.phase{border:1px solid var(--line);border-radius:8px;padding:13px 12px;background:#102030}.phase span{color:var(--cyan);font-size:11px;letter-spacing:.07em;font-weight:650}.phase b{display:block;font-size:12px;line-height:1.4;margin-top:5px}.phase small{color:var(--dim);font-size:11px}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel{padding:24px}.panel h3{font-size:21px}.panel ul{padding-left:18px;color:var(--muted);font-size:13px}.panel li{margin-bottom:8px}.panel .sub{margin-top:0;color:var(--cyan);font-size:12px;font-weight:650}.panel .status{display:inline-block}.split{display:grid;grid-template-columns:1fr 1fr;gap:40px}.profile-text p{color:var(--muted);font-size:15px;margin:12px 0}.timeline{display:grid;gap:0}.timeline-item{display:grid;grid-template-columns:13px 1fr;gap:16px;position:relative;padding:0 0 25px}.timeline-item:not(:last-child):before{content:"";position:absolute;top:10px;bottom:0;left:5px;width:1px;background:var(--line)}.dot{width:11px;height:11px;background:#0b1928;border:2px solid var(--cyan);border-radius:100%;margin-top:7px;z-index:1}.timeline-item b{font-size:15px}.timeline-item span{display:block;font-size:12px;color:var(--cyan)}.timeline-item p{color:var(--muted);font-size:13px;margin:5px 0 0}.contact{display:flex;align-items:center;justify-content:space-between;gap:26px;border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:#122538}.contact h2{font-size:29px;line-height:1.15;margin:0 0 9px}.contact p{margin:0;color:var(--muted);font-size:14px}.contact .actions{flex-shrink:0}.footer{padding:26px 0;color:var(--dim);font-size:12px}.footer .container{display:flex;align-items:center;justify-content:space-between;gap:14px}.footer a{font-size:12px}
+dialog{max-width:min(720px,calc(100% - 28px));width:100%;max-height:calc(100vh - 36px);padding:0;border:1px solid #4c6b84;background:#101e2e;color:var(--text);border-radius:15px;box-shadow:0 25px 100px #0009}dialog::backdrop{background:#050c16ce;backdrop-filter:blur(4px)}.dialog-content{padding:30px}.dialog-header{display:flex;justify-content:space-between;align-items:start;gap:14px}.dialog-header h2{font-size:28px;line-height:1.08;letter-spacing:-.035em;margin:9px 0 20px}.dialog-close{border:1px solid var(--line);border-radius:6px;background:#12263a;color:var(--cyan);font-size:21px;line-height:1;padding:8px 12px}.dialog-content h3{margin:23px 0 5px;color:var(--text);font-size:16px}.dialog-content p,.dialog-content li{font-size:14px;color:var(--muted)}.dialog-content ul{padding-left:19px}.dialog-content li{margin:7px 0}.dialog-content .next{border-left:2px solid var(--cyan);padding-left:14px;color:var(--muted);font-size:13px;margin:24px 0 0}
+@media(max-width:1000px){.nav-links{gap:15px}.hero-inner{padding:75px 0 62px;min-height:0}.hero h1{font-size:clamp(48px,7vw,72px)}.hero .lead{font-size:19px}.projects-grid{grid-template-columns:repeat(2,1fr)}.section{padding:58px 0}.roadmap{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.container{width:calc(100% - 34px)}.nav{height:64px}.mobile-toggle{display:block}.nav-links{position:absolute;top:64px;left:0;right:0;background:#0b1929;border-bottom:1px solid var(--line);display:none;flex-direction:column;align-items:stretch;padding:12px 17px 20px;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px 10px;border-bottom:1px solid var(--line)}.nav-links .nav-github{margin-top:10px}.hero-inner{grid-template-columns:1fr;gap:12px;padding:55px 0 37px}.hero h1{font-size:clamp(47px,11vw,72px)}.hero .copy{font-size:14px}.hero-visual{max-width:320px}.focus-inner{grid-template-columns:1fr}.focus-item,.focus-item:first-child{padding:12px 0;border-right:0;border-bottom:1px solid var(--line)}.focus-item:last-child{border-bottom:0}.section{padding:48px 0}.section-head{flex-direction:column;align-items:start;gap:12px;margin-bottom:24px}.section-head h2{font-size:33px}.projects-grid,.research-wrap,.experience-grid,.split{grid-template-columns:1fr;gap:13px}.project{min-height:270px;padding:20px}.research-card,.panel{padding:20px}.roadmap{gap:8px}.contact{flex-direction:column;align-items:start;padding:23px}.contact .actions{flex-shrink:1}.footer .container{flex-direction:column;align-items:start}.dialog-content{padding:23px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit-spin,.orbit-reverse,.orbit-dash,.pulse{animation:none}.btn,.project{transition:none}.btn:hover,.project:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#home"><strong>JR</strong> / SECURITY</a>
+    <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a class="nav-github" href="https://github.com/jorgerodriguezpagan-gif" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div>
+      <div class="eyebrow">Cybersecurity · Engineering · Research</div>
+      <h1>Jorge <span>Rodriguez.</span></h1>
+      <p class="lead">Engineering security for an evolving digital and quantum future.</p>
+      <p class="copy">Cybersecurity student and emerging security practitioner exploring secure infrastructure, post-quantum cryptography, and aerospace communications. Building practical systems, documenting evidence, and learning through experimentation.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#about">Professional profile</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="orbital" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="core"><stop offset="0%" stop-color="#315d7d"/><stop offset="100%" stop-color="#11283d"/></radialGradient>
+          <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#294d68"/><stop offset="100%" stop-color="#142a40"/></linearGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <g fill="none" stroke="#294b65" stroke-width="1">
+          <circle cx="220" cy="220" r="191" stroke-dasharray="2 7"/><circle cx="220" cy="220" r="169"/><circle cx="220" cy="220" r="138" stroke-dasharray="4 6" class="orbit-dash"/><circle cx="220" cy="220" r="107"/><circle cx="220" cy="220" r="78"/>
+          <path d="M220 29V142M220 298V411M29 220H142M298 220H411M85 85L144 144M296 296L355 355M85 355L144 296M296 144L355 85"/>
+          <path d="M165 59L182 105M275 59L258 105M381 165L335 182M381 275L335 258M275 381L258 335M165 381L182 335M59 275L105 258M59 165L105 182"/>
+        </g>
+        <g class="orbit-spin" fill="none">
+          <circle cx="220" cy="220" r="169" stroke="#80cfff" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="78 984"/>
+          <circle cx="220" cy="220" r="138" stroke="#80cfff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="7 75"/>
+          <g fill="#80cfff" filter="url(#glow)"><circle cx="389" cy="220" r="3.5"/><circle cx="101" cy="101" r="3"/><circle cx="220" cy="358" r="3.5"/></g>
+        </g>
+        <g class="orbit-reverse" fill="none">
+          <circle cx="220" cy="220" r="107" stroke="#80cfff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="28 140"/>
+          <circle cx="220" cy="113" r="4" fill="#80cfff" filter="url(#glow)"/><circle cx="144.4" cy="295.6" r="3" fill="#80cfff"/>
+          <circle cx="220" cy="411" r="2.5" fill="#80cfff"/>
+        </g>
+        <g fill="#80cfff" class="pulse"><circle cx="220" cy="51" r="2.5"/><circle cx="51" cy="220" r="2.5"/><circle cx="220" cy="389" r="2.5"/><circle cx="358" cy="220" r="2.5"/></g>
+        <circle cx="220" cy="220" r="67" fill="url(#core)" stroke="#456f8e" stroke-width="1"/>
+        <path d="M220 163L265 180V218Q265 252 220 279Q175 252 175 218V180Z" fill="url(#shield)" stroke="#80cfff" stroke-width="2"/>
+        <path d="M220 175L254 188V217Q254 244 220 265Q186 244 186 217V188Z" fill="none" stroke="#80cfff42"/>
+        <rect x="204" y="211" width="32" height="29" rx="4" fill="none" stroke="#c3eaff" stroke-width="2"/>
+        <path d="M209 211V201A11 11 0 0 1 231 201V211" stroke="#c3eaff" fill="none" stroke-width="2"/>
+        <circle cx="220" cy="222" r="3" fill="#c3eaff"/><path d="M220 225V231" stroke="#c3eaff" stroke-width="2" stroke-linecap="round"/>
+        <g fill="#80cfff" font-size="9" font-family="Segoe UI, sans-serif" letter-spacing="1.8" font-weight="600"><text x="220" y="16" text-anchor="middle">RESEARCH</text><text x="220" y="438" text-anchor="middle">INFRASTRUCTURE</text><text x="29" y="211" text-anchor="start">SECURITY</text><text x="411" y="211" text-anchor="end">RESILIENCE</text></g>
+      </svg>
+      <p class="visual-caption">SYSTEMS · TRUST · RESILIENCE</p>
+    </div>
+  </div>
+</section>
+<div class="focus-strip">
+  <div class="container focus-inner">
+    <div class="focus-item"><b>Secure infrastructure</b><span>Cloud · Linux · Networks · Identity</span></div>
+    <div class="focus-item"><b>Cryptography &amp; research</b><span>PKI · Quantum resilience · Secure protocols</span></div>
+    <div class="focus-item"><b>Aerospace security</b><span>Telemetry · Firmware · Communications</span></div>
+  </div>
+</div>
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head"><div><div class="kicker">Technical portfolio</div><h2>Selected projects</h2></div><p>Independent engineering, hands-on homelabs, and academic cybersecurity exercises. Case studies will expand as supporting evidence is prepared.</p></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
+      <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+      <button class="filter" type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
+      <button class="filter" type="button" data-filter="academic" aria-pressed="false">Academic</button>
+      <button class="filter" type="button" data-filter="homelab" aria-pressed="false">Homelabs</button>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <article class="project" data-categories="research homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 2l12 7v14l-12 7-12-7V9zM4 9l12 7 12-7M16 16v14"/><circle cx="16" cy="16" r="4"/></svg></span><span class="status planned">Planned research</span></div>
+        <h3>Quantum-Resilient Communications Lab</h3><p>A planned isolated research environment for standardized post-quantum algorithms, hybrid communications and comparative performance testing.</p>
+        <div class="tags"><span>ML-KEM</span><span>ML-DSA</span><span>TLS</span></div><button class="project-link" data-project="pqc" type="button">Research plan <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="research engineering homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M12 10l10 10-6 6-10-10zM5 3l6 6-3 3-6-6zM23 21l6 6-3 3-6-6zM18 5c5 0 9 4 9 9M18 10c2 0 4 2 4 4"/></svg></span><span class="status">Independent work</span></div>
+        <h3>Satellite Security Engineering</h3><p>Simulated spacecraft and ground-station security, from encrypted telemetry to command authentication and signed firmware updates.</p>
+        <div class="tags"><span>Python</span><span>MQTT</span><span>Cryptography</span></div><button class="project-link" data-project="satellite" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="academic homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 25V17h7v8M12 25V10h7v15M20 25V4h7v21M3 27h26"/><path d="M4 8l6 4 6-5 6 3 5-6"/></svg></span><span class="status practice">Academic labs</span></div>
+        <h3>Security Operations &amp; Detection</h3><p>Security-event investigation, SIEM queries, alert analysis, log analysis and malware detection exercises.</p>
+        <div class="tags"><span>Elastic</span><span>Splunk</span><span>YARA</span></div><button class="project-link" data-project="soc" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="academic engineering homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 24h17a5 5 0 0 0 0-10 9 9 0 0 0-17-4 7 7 0 0 0 0 14zM11 18l3 3 7-7"/></svg></span><span class="status practice">Academic labs</span></div>
+        <h3>Cloud Security &amp; Infrastructure</h3><p>Cloud infrastructure configuration and access management, resilient deployment architecture, and network-security fundamentals.</p>
+        <div class="tags"><span>AWS</span><span>IAM</span><span>NGFW</span></div><button class="project-link" data-project="cloud" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="academic engineering homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="17" rx="2"/><path d="M9 10l4 3-4 3M16 17h7M16 21v7M9 28h14"/></svg></span><span class="status practice">Academic labs</span></div>
+        <h3>Linux &amp; Network Engineering</h3><p>Linux administration, service configuration, scripting, virtual networks, DNS, DHCP and subnet design.</p>
+        <div class="tags"><span>Linux</span><span>GNS3</span><span>VirtualBox</span></div><button class="project-link" data-project="linux" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="engineering homelab academic">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="6" y="13" width="20" height="15" rx="3"/><path d="M10 13V9a6 6 0 0 1 12 0v4M16 19v4"/><circle cx="16" cy="19" r="1"/></svg></span><span class="status">Mixed projects</span></div>
+        <h3>Identity &amp; Application Security</h3><p>Authentication-focused web development, access control, OAuth and foundational application-security coursework.</p>
+        <div class="tags"><span>Flask</span><span>Keycloak</span><span>OAuth</span></div><button class="project-link" data-project="app" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="research academic">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="11" cy="12" r="7"/><path d="M16 17l13 13M20 21l4-4M24 25l4-4"/><path d="M8 12h6M11 9v6"/></svg></span><span class="status practice">Academic labs</span></div>
+        <h3>Applied Cryptography &amp; PKI</h3><p>Certificate management, encryption and decryption fundamentals, digital signatures, and cryptographic trust.</p>
+        <div class="tags"><span>PKI</span><span>OpenSSL</span><span>Certificates</span></div><button class="project-link" data-project="crypto" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="project" data-categories="engineering homelab">
+        <div class="project-top"><span class="project-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 10a21 21 0 0 1 26 0M7 15a15 15 0 0 1 18 0M11 20a8 8 0 0 1 10 0"/><circle cx="16" cy="25" r="2"/><path d="M27 23v6M24 26h6"/></svg></span><span class="status">Independent work</span></div>
+        <h3>IrisSpring Security Tools</h3><p>Independent experiments in local network visibility, cybersecurity-assistant development and graphical security interfaces.</p>
+        <div class="tags"><span>Python</span><span>Flask</span><span>Monitoring</span></div><button class="project-link" data-project="iris" type="button">Project overview <span aria-hidden="true">↗</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section" id="research">
+  <div class="container">
+    <div class="section-head"><div><div class="kicker">Flagship research</div><h2>Post-quantum cryptography</h2></div><p>Planned work exploring quantum-resilient secure communications, with a future application to simulated space systems.</p></div>
+    <div class="research-wrap">
+      <div class="research-card">
+        <span class="status planned">Lab not yet deployed</span>
+        <h3>Quantum-Resilient Communications Laboratory</h3>
+        <p>The research goal is to evaluate classical, post-quantum and hybrid approaches in an isolated lab, documenting implementation choices, interoperability, performance, and limitations.</p>
+        <div class="tags"><span>ML-KEM</span><span>ML-DSA</span><span>SLH-DSA</span><span>Secure communications</span></div>
+        <button class="btn" type="button" data-project="pqc">Read the research plan <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="network-diagram">
+        <svg viewBox="0 0 480 250" role="img" aria-labelledby="diagram-title diagram-description"><title id="diagram-title">Proposed PQC lab architecture</title><desc id="diagram-description">Two Ubuntu virtual machines act as simulated ground station and spacecraft, exchanging secure communications within an isolated network and recording measurements.</desc>
+          <rect x="7" y="7" width="466" height="236" rx="10" stroke="#355870" stroke-dasharray="5 5" fill="none"/>
+          <text x="240" y="27" text-anchor="middle" font-size="10" font-weight="600" letter-spacing="1.4" fill="#a7b8ca">ISOLATED VIRTUAL ENVIRONMENT</text>
+          <g fill="#142c40" stroke="#456780"><rect x="25" y="49" width="169" height="81" rx="6"/><rect x="286" y="49" width="169" height="81" rx="6"/><rect x="129" y="176" width="222" height="50" rx="6"/></g>
+          <g stroke="#80cfff" stroke-width="1.5" fill="none"><rect x="96" y="61" width="27" height="17" rx="1"/><path d="M109.5 78v6m-9 0h18"/><rect x="357" y="61" width="27" height="17" rx="1"/><path d="M370.5 78v6m-9 0h18"/><path d="M194 90h92m-84-4-8 4 8 4m76-8 8 4-8 4"/><path d="M109 130v25h262v-25M240 155v21" stroke-dasharray="4 4" stroke="#55748a"/></g>
+          <g fill="#f2f7fb" font-size="12" text-anchor="middle" font-weight="650"><text x="109.5" y="101">Ground station</text><text x="370.5" y="101">Spacecraft simulator</text><text x="240" y="196">Measurement &amp; analysis</text></g>
+          <g fill="#a7b8ca" font-size="10.5" text-anchor="middle"><text x="109.5" y="116">Ubuntu client VM</text><text x="370.5" y="116">Ubuntu server VM</text><text x="240" y="212">Latency · Key sizes · Resources</text><text x="240" y="81" fill="#80cfff">Secure link</text></g>
+        </svg>
+      </div>
+    </div>
+    <div class="roadmap" aria-label="PQC research roadmap">
+      <div class="phase"><span>01</span><b>Isolated lab setup</b><small>Planned</small></div>
+      <div class="phase"><span>02</span><b>Classical baseline</b><small>Planned</small></div>
+      <div class="phase"><span>03</span><b>PQC experiments</b><small>Planned</small></div>
+      <div class="phase"><span>04</span><b>Results and report</b><small>Planned</small></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-head"><div><div class="kicker">Professional development</div><h2>Experience &amp; leadership</h2></div><p>Developing practical skills alongside technical education, collaborative work and community leadership.</p></div>
+    <div class="experience-grid">
+      <article class="panel"><span class="status">Profile in preparation</span><h3>CyberTrust</h3><p class="sub">Professional cybersecurity experience</p><p>Scope, responsibilities, dates and approved deliverables will be added once confirmed. No client information, sensitive data or proprietary details are published here.</p></article>
+      <article class="panel"><span class="status">Community leadership</span><h3>Foundations of Cosmic Awareness</h3><p class="sub">Founder &amp; President</p><p>Developing education and community initiatives focused on curiosity, science, consciousness and interdisciplinary exploration.</p><ul><li>Youth education and outreach through the FOCA Youth Lab.</li><li>Campus engagement, collaboration and educational event planning.</li></ul><a href="https://focawareness.org/" target="_blank" rel="noopener noreferrer">FOCA website ↗</a></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head"><div><div class="kicker">About me</div><h2>From curiosity to engineering</h2></div></div>
+    <div class="split">
+      <div class="profile-text">
+        <p>I'm Jorge Rodriguez, a cybersecurity student with a long-term interest in protecting the digital systems that enable scientific progress, space exploration and critical communications.</p>
+        <p>My work brings together security operations, secure software, network engineering, and cryptography. I document independent projects and academic labs with an emphasis on reproducibility, evidence, and honest discussion of limitations.</p>
+        <p>My research interests include post-quantum cryptography, satellite communication security, and resilient infrastructure.</p>
+        <div class="tags"><span>Cybersecurity</span><span>Security engineering</span><span>Space systems</span><span>Research</span></div>
+      </div>
+      <div class="timeline" aria-label="Education and credentials">
+        <div class="timeline-item"><span class="dot"></span><div><span>2025 – Present</span><b>Springfield Technical Community College</b><p>A.S. Computer Information Technology — Cybersecurity track. Expected graduation: May 2027.</p></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><span>2025</span><b>Harvard CS50 Introduction to Cybersecurity</b><p>Additional cybersecurity coursework.</p></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><span>Ongoing</span><b>Independent homelabs &amp; engineering</b><p>Exploring Linux, cloud security, telemetry systems and quantum-resilient communications.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact">
+      <div><h2>Let's connect.</h2><p>Open to learning, technical collaboration and cybersecurity opportunities. A current résumé will be added after review.</p></div>
+      <div class="actions"><a class="btn primary" href="https://github.com/jorgerodriguezpagan-gif" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a><a class="btn" href="https://www.linkedin.com/in/jorgerodriguezpagan/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="container"><span>© <span id="year">2026</span> Jorge Rodriguez</span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-content">
+    <div class="dialog-header"><div><div class="kicker" id="dialog-kicker">Project overview</div><h2 id="dialog-title"></h2></div><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
+    <div id="dialog-body"></div>
+  </div>
+</dialog>
+<script>
+"use strict";
+const data={
+pqc:{title:"Quantum-Resilient Communications Laboratory",kicker:"Planned research case study",summary:"A planned hands-on research project investigating quantum-resilient key establishment, signature verification, and secure communications in an isolated virtual laboratory.",objectives:["Compare classical and post-quantum approaches using consistent test conditions.","Investigate standardized ML-KEM, ML-DSA and SLH-DSA algorithms.","Evaluate hybrid communications, interoperability, key and signature sizes, latency, and computational cost.","Explore how lessons could apply to simulated spacecraft telemetry."],evidence:"No experiments or benchmark results have been completed for this new laboratory yet. Planned evidence includes architecture diagrams, environment versions, sanitized screenshots, methodology, result tables, and a reproducible research report.",next:"Next milestone: prepare two isolated virtual machines and document the lab environment before collecting a classical baseline."},
+satellite:{title:"Satellite Security Engineering Series",kicker:"Independent project case study",summary:"A series of simulated satellite security projects exploring ways to protect communications, authentication and firmware integrity.",objectives:["Encrypted telemetry and secure networked telemetry using Python and MQTT/TLS.","Authenticated command uplink and replay protection concepts.","Secure downlink and logging.","Digital signatures and verification for simulated firmware updates.","Satellite networking experiments; final networking configuration still requires review."],evidence:"Earlier work included individual prototypes and tests. Source files, sanitized logs, and completion status will be consolidated and verified before detailed publication.",next:"Next milestone: recover the original project files and prepare a verified case study for each simulation."},
+soc:{title:"Security Operations & Detection",kicker:"Academic lab case study",summary:"Hands-on coursework exploring event investigation, analysis and detection engineering in controlled training environments.",objectives:["Explore event and alert data using Elastic and Splunk.","Practice security incident investigation and web-log review.","Develop and evaluate YARA detection rules, with attention to coverage and false positives."],evidence:"Course exercises and learning outcomes are being organized. Some detection tuning was incomplete and will be documented transparently; no proprietary training tokens or environment details will be published.",next:"Next milestone: prepare sanitized screenshots and plain-language descriptions of investigation methods and results."},
+cloud:{title:"Cloud Security & Infrastructure",kicker:"Academic lab case study",summary:"Practical cloud-security and infrastructure exercises focused on resilient services and access management.",objectives:["Configure IAM permissions and virtual compute environments.","Explore load balancing, launch templates, and auto scaling.","Work with next-generation firewall deployment fundamentals."],evidence:"AWS and firewall lab work have been undertaken. Completion status and sanitized configurations require verification before publication.",next:"Next milestone: document an approved architectural diagram and the principle of least privilege."},
+linux:{title:"Linux & Network Engineering",kicker:"Academic lab case study",summary:"Coursework and lab exercises in Linux system administration, virtual networking and infrastructure configuration.",objectives:["Practice Linux administration, permissions, logging and shell scripting.","Configure virtual networks and services, including DHCP and DNS.","Study subnet allocation, network connectivity, and service management."],evidence:"Supporting diagrams, command outputs and coursework summaries will be prepared without credentials, internal addresses or assessment answers.",next:"Next milestone: collect approved lab reports and architecture diagrams."},
+app:{title:"Identity & Application Security",kicker:"Independent and academic case study",summary:"Experiments with secure authentication and identity management, combining independent web development and controlled coursework.",objectives:["Explore registration and login flows in a Flask application.","Practice session protection, access control, and application security fundamentals.","Configure identity-provider and OAuth proxy concepts in a training environment."],evidence:"The Flask prototype and controlled identity-management lab work are available as topics for documentation; original sources and results need review.",next:"Next milestone: audit the prototype configuration and publish only sanitized, authorized documentation."},
+crypto:{title:"Applied Cryptography & PKI",kicker:"Academic lab case study",summary:"Hands-on studies of cryptographic concepts and the infrastructure supporting trusted digital communications.",objectives:["Explore symmetric and asymmetric cryptography concepts.","Practice certificate issuance, trust chains and certificate validation.","Study digital signatures, historical cryptography and modern encryption approaches."],evidence:"Laboratory work will be summarized using non-sensitive examples and confirmed learning outcomes.",next:"Next milestone: create sanitized notes on trust chains and a cryptographic concepts summary."},
+iris:{title:"IrisSpring Security Tools",kicker:"Independent project case study",summary:"Experiments with local network visibility and an evolving cybersecurity-assistant concept, built through Python and web development.",objectives:["Explore responsible device visibility on owned local networks.","Experiment with graphical and web-based security interfaces.","Develop readable ways to display monitoring information and security observations."],evidence:"Earlier prototypes were developed; current feature state and original source code need review before a release is described.",next:"Next milestone: consolidate prototype repositories and document the feature set, scope, and limitations."}
+};
+const dialog=document.getElementById("project-dialog"),dialogBody=document.getElementById("dialog-body");
+let opener=null;
+function createText(tag,content){const e=document.createElement(tag);e.textContent=content;return e;}
+function openProject(id,button){const p=data[id];if(!p)return;opener=button;document.getElementById("dialog-title").textContent=p.title;document.getElementById("dialog-kicker").textContent=p.kicker;dialogBody.replaceChildren();dialogBody.append(createText("p",p.summary),createText("h3","Technical scope"));const ul=document.createElement("ul");p.objectives.forEach(x=>ul.append(createText("li",x)));dialogBody.append(ul,createText("h3","Evidence & current status"),createText("p",p.evidence));const next=createText("p",p.next);next.className="next";dialogBody.append(next);dialog.showModal();document.querySelector(".dialog-close").focus();}
+document.querySelectorAll("[data-project]").forEach(btn=>btn.addEventListener("click",()=>openProject(btn.dataset.project,btn)));
+document.querySelector(".dialog-close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("close",()=>{if(opener)opener.focus();});
+dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+const filters=[...document.querySelectorAll(".filter")],projects=[...document.querySelectorAll(".project")];
+filters.forEach(button=>button.addEventListener("click",()=>{filters.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));const selected=button.dataset.filter;projects.forEach(p=>p.hidden=selected!=="all"&&!p.dataset.categories.split(" ").includes(selected));}));
+const toggle=document.querySelector(".mobile-toggle"),nav=document.getElementById("nav-links");
+function closeMenu(){toggle.setAttribute("aria-expanded","false");nav.classList.remove("open");}
+toggle.addEventListener("click",()=>{const open=toggle.getAttribute("aria-expanded")==="true";toggle.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open);});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){closeMenu();toggle.focus();}});document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
